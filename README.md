@@ -24,3 +24,7 @@ Ferramentas
 - Testes manuais funcionais, caixa-preta, nos níveis de sistema e aceite
 
 Projeto de QA - testes manuais funcionais, User Stories, mind-map e casos de teste (step-by-step e BDD) da loja fictícia SwagLabs Shopping
+
+
+Perfil DIO: 
+https://web.dio.me/users/cidinha_de_souza
